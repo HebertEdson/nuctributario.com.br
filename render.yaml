@@ -11,8 +11,8 @@ services:
       - key: NODE_ENV
         value: production
       - key: FORMSPREE_URL
-        value: https://formspree.io/f/mkoagwdj
+        sync: false
       - key: NODE_VERSION
         value: 20.18.0
       - key: DATAJUD_API_KEY
-        value: cDZHYzlZa0JadVREZDJCendQbXY6SkJlTzNjLV9TRENyQk1RdnFKZGRQdw==
+        sync: false
